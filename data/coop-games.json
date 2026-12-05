@@ -1,0 +1,2005 @@
+[
+  {
+    "slug": "a-way-out",
+    "name": "A Way Out",
+    "players": "2",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": true,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend"
+    ],
+    "desc": "Cinematic 2-player prison-break story with mandatory split-screen and free Friend's Pass.",
+    "tags": [
+      "2 players",
+      "Friend's Pass",
+      "Story"
+    ],
+    "cover": "lime",
+    "url": "games/a-way-out",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [
+      "gamepass"
+    ],
+    "usd": "$29.99",
+    "vibe": [
+      "Date Night"
+    ]
+  },
+  {
+    "slug": "astroneer",
+    "name": "Astroneer",
+    "players": "2-4",
+    "mode": [
+      "online"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "friend",
+      "partner",
+      "family"
+    ],
+    "desc": "Relaxed terraforming and base-building across colorful planets.",
+    "tags": [
+      "2\u20134 players",
+      "Relaxing",
+      "Sandbox"
+    ],
+    "cover": "darkcover",
+    "url": "games/astroneer",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Co-op"
+    ]
+  },
+  {
+    "slug": "back-4-blood",
+    "name": "Back 4 Blood",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "friend"
+    ],
+    "desc": "Card-driven 4-player zombie co-op shooter with full cross-play.",
+    "tags": [
+      "4 players",
+      "Cross-play",
+      "Shooter"
+    ],
+    "cover": "darkcover",
+    "url": "games/back-4-blood",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [
+      "gamepass",
+      "psplus"
+    ],
+    "usd": "$59.99",
+    "vibe": [
+      "4-Player"
+    ]
+  },
+  {
+    "slug": "baldurs-gate-3",
+    "name": "Baldur's Gate 3",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend"
+    ],
+    "desc": "Deep turn-based D&D RPG playable in 2-player split-screen or 4-player online.",
+    "tags": [
+      "2\u20134 players",
+      "RPG",
+      "Couch + Online"
+    ],
+    "cover": "coral",
+    "url": "games/baldurs-gate-3",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$59.99",
+    "vibe": [
+      "Date Night",
+      "RPG"
+    ]
+  },
+  {
+    "slug": "battleblock-theater",
+    "name": "BattleBlock Theater",
+    "players": "2",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Slapstick 2-player co-op platformer built around helping\u2014or trolling\u2014your partner.",
+    "tags": [
+      "2 players",
+      "Couch co-op",
+      "Comedy"
+    ],
+    "cover": "coral",
+    "url": "games/battleblock-theater",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Co-op"
+    ]
+  },
+  {
+    "slug": "brothers-a-tale-of-two-sons",
+    "name": "Brothers: A Tale of Two Sons",
+    "players": "2",
+    "mode": [
+      "local"
+    ],
+    "onecopy": true,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Short, emotional 2-player puzzle adventure with simple controls.",
+    "tags": [
+      "2 players",
+      "One-copy local",
+      "Short"
+    ],
+    "cover": "lime",
+    "url": "games/brothers-a-tale-of-two-sons",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Co-op"
+    ]
+  },
+  {
+    "slug": "castle-crashers",
+    "name": "Castle Crashers",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "friend",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Classic 2D arcade beat-'em-up for quick couch or online sessions.",
+    "tags": [
+      "2\u20134 players",
+      "Arcade",
+      "Low-spec"
+    ],
+    "cover": "",
+    "url": "games/castle-crashers",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Co-op"
+    ]
+  },
+  {
+    "slug": "cuphead",
+    "name": "Cuphead",
+    "players": "2",
+    "mode": [
+      "local"
+    ],
+    "onecopy": true,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend"
+    ],
+    "desc": "Hand-drawn run-and-gun boss rush for two players who enjoy tough challenges.",
+    "tags": [
+      "2 players",
+      "One-copy local",
+      "Hardcore"
+    ],
+    "cover": "lime",
+    "url": "games/cuphead",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Under $20"
+    ]
+  },
+  {
+    "slug": "deep-rock-galactic",
+    "name": "Deep Rock Galactic",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "friend"
+    ],
+    "desc": "Class-based cave mining and swarm defense with distinct team roles.",
+    "tags": [
+      "4 players",
+      "Team roles",
+      "Online"
+    ],
+    "cover": "darkcover",
+    "url": "games/deep-rock-galactic",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [
+      "gamepass"
+    ],
+    "usd": "$29.99",
+    "vibe": [
+      "4-Player"
+    ]
+  },
+  {
+    "slug": "devour",
+    "name": "DEVOUR",
+    "players": "2-4",
+    "mode": [
+      "online"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "friend"
+    ],
+    "desc": "Budget 1\u20134 player co-op horror escape runs with high tension.",
+    "tags": [
+      "Under $10",
+      "Horror",
+      "Online"
+    ],
+    "cover": "darkcover",
+    "url": "games/devour",
+    "plat": [
+      "pc"
+    ],
+    "subs": [],
+    "usd": "$4.99",
+    "vibe": [
+      "Under $10",
+      "Horror"
+    ]
+  },
+  {
+    "slug": "divinity-original-sin-2",
+    "name": "Divinity: Original Sin 2",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend"
+    ],
+    "desc": "Tactical turn-based co-op RPG with reactive quests and split-screen support.",
+    "tags": [
+      "2\u20134 players",
+      "RPG",
+      "Couch + Online"
+    ],
+    "cover": "coral",
+    "url": "games/divinity-original-sin-2",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Co-op"
+    ]
+  },
+  {
+    "slug": "dont-starve-together",
+    "name": "Don't Starve Together",
+    "players": "2-4",
+    "mode": [
+      "online"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend"
+    ],
+    "desc": "Atmospheric wilderness survival where seasonal prep is a team effort.",
+    "tags": [
+      "Survival",
+      "Low-spec",
+      "Online"
+    ],
+    "cover": "darkcover",
+    "url": "games/dont-starve-together",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [],
+    "usd": "$14.99",
+    "vibe": [
+      "Under $20"
+    ]
+  },
+  {
+    "slug": "for-the-king",
+    "name": "For The King",
+    "players": "2-3",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "friend",
+      "partner"
+    ],
+    "desc": "Tabletop-style turn-based roguelike adventure for 2\u20133 players.",
+    "tags": [
+      "2\u20133 players",
+      "Turn-based",
+      "No mic needed"
+    ],
+    "cover": "coral",
+    "url": "games/for-the-king",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Co-op"
+    ]
+  },
+  {
+    "slug": "gang-beasts",
+    "name": "Gang Beasts",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": true,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "friend",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Wobbly physics party brawling for chaotic couch nights.",
+    "tags": [
+      "Party",
+      "Couch co-op",
+      "Beginner"
+    ],
+    "cover": "lime",
+    "url": "games/gang-beasts",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [
+      "gamepass"
+    ],
+    "usd": "$19.99",
+    "vibe": [
+      "Under $20",
+      "Party"
+    ]
+  },
+  {
+    "slug": "grounded",
+    "name": "Grounded",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "friend",
+      "partner"
+    ],
+    "desc": "Backyard survival crafting with full cross-play and shared base building.",
+    "tags": [
+      "2\u20134 players",
+      "Cross-play",
+      "Survival"
+    ],
+    "cover": "darkcover",
+    "url": "games/grounded",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [
+      "gamepass"
+    ],
+    "usd": "$39.99",
+    "vibe": [
+      "Survival"
+    ]
+  },
+  {
+    "slug": "human-fall-flat",
+    "name": "Human: Fall Flat",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Goofy physics puzzle platforming that stays forgiving for non-gamers.",
+    "tags": [
+      "2\u20138 players",
+      "Beginner",
+      "Physics"
+    ],
+    "cover": "coral",
+    "url": "games/human-fall-flat",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [
+      "gamepass",
+      "psplus"
+    ],
+    "usd": "$19.99",
+    "vibe": [
+      "Family",
+      "Under $20"
+    ]
+  },
+  {
+    "slug": "ibb-and-obb",
+    "name": "ibb & obb",
+    "players": "2",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "nongamer"
+    ],
+    "desc": "Minimalist 2-player gravity puzzle platformer ideal for couples.",
+    "tags": [
+      "2 players",
+      "Under $10",
+      "Puzzle"
+    ],
+    "cover": "coral",
+    "url": "games/ibb-and-obb",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Co-op"
+    ]
+  },
+  {
+    "slug": "it-takes-two",
+    "name": "It Takes Two",
+    "players": "2",
+    "mode": [
+      "online",
+      "local",
+      "crossplay"
+    ],
+    "onecopy": true,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "nongamer"
+    ],
+    "desc": "Inventive 2-player story adventure with free Friend's Pass and genre-mixing levels.",
+    "tags": [
+      "2 players",
+      "Friend's Pass",
+      "Best for couples"
+    ],
+    "cover": "lime",
+    "url": "games/it-takes-two",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [
+      "gamepass",
+      "psplus"
+    ],
+    "usd": "$39.99",
+    "vibe": [
+      "Date Night",
+      "Family"
+    ]
+  },
+  {
+    "slug": "keep-talking-and-nobody-explodes",
+    "name": "Keep Talking and Nobody Explodes",
+    "players": "2-4",
+    "mode": [
+      "local"
+    ],
+    "onecopy": true,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "family",
+      "nongamer"
+    ],
+    "desc": "One-copy asymmetric bomb-defusal game using a printable manual.",
+    "tags": [
+      "One-copy",
+      "Communication",
+      "Short"
+    ],
+    "cover": "lime",
+    "url": "games/keep-talking-and-nobody-explodes",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [],
+    "usd": "$14.99",
+    "vibe": [
+      "Under $20",
+      "Party"
+    ]
+  },
+  {
+    "slug": "keywe",
+    "name": "KeyWe",
+    "players": "2",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Cute 2-player postal-office chaos starring two kiwi birds.",
+    "tags": [
+      "2 players",
+      "Cute",
+      "Couch + Online"
+    ],
+    "cover": "coral",
+    "url": "games/keywe",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Co-op"
+    ]
+  },
+  {
+    "slug": "left-4-dead-2",
+    "name": "Left 4 Dead 2",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "friend"
+    ],
+    "desc": "Fast, timeless 4-player zombie campaign shooter that runs on almost any PC.",
+    "tags": [
+      "4 players",
+      "Low-spec",
+      "Classic"
+    ],
+    "cover": "",
+    "url": "games/left-4-dead-2",
+    "plat": [
+      "pc"
+    ],
+    "subs": [],
+    "usd": "$9.99",
+    "vibe": [
+      "Under $10"
+    ]
+  },
+  {
+    "slug": "lego-star-wars-the-skywalker-saga",
+    "name": "LEGO Star Wars: The Skywalker Saga",
+    "players": "2",
+    "mode": [
+      "local"
+    ],
+    "onecopy": true,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Drop-in/drop-out 2-player couch co-op across all nine Star Wars films.",
+    "tags": [
+      "2 players",
+      "One-copy local",
+      "Family"
+    ],
+    "cover": "lime",
+    "url": "games/lego-star-wars-the-skywalker-saga",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [
+      "gamepass"
+    ],
+    "usd": "$59.99",
+    "vibe": [
+      "Family"
+    ]
+  },
+  {
+    "slug": "lovers-in-a-dangerous-spacetime",
+    "name": "Lovers in a Dangerous Spacetime",
+    "players": "2-4",
+    "mode": [
+      "local"
+    ],
+    "onecopy": true,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Neon spaceship co-op where players run between shields, thrusters, and turrets.",
+    "tags": [
+      "2\u20134 players",
+      "Couch co-op",
+      "One-copy"
+    ],
+    "cover": "lime",
+    "url": "games/lovers-in-a-dangerous-spacetime",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [],
+    "usd": "$14.99",
+    "vibe": [
+      "Under $20",
+      "Family"
+    ]
+  },
+  {
+    "slug": "minecraft-dungeons",
+    "name": "Minecraft Dungeons",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "family",
+      "friend",
+      "nongamer"
+    ],
+    "desc": "Approachable isometric dungeon crawler with full cross-play.",
+    "tags": [
+      "2\u20134 players",
+      "Cross-play",
+      "Family"
+    ],
+    "cover": "",
+    "url": "games/minecraft-dungeons",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [
+      "gamepass"
+    ],
+    "usd": "$19.99",
+    "vibe": [
+      "Family",
+      "Under $20"
+    ]
+  },
+  {
+    "slug": "minecraft",
+    "name": "Minecraft",
+    "players": "4+",
+    "mode": [
+      "online",
+      "local",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Endless co-op building and survival across Bedrock cross-play or Java servers.",
+    "tags": [
+      "Cross-play",
+      "Sandbox",
+      "All ages"
+    ],
+    "cover": "coral",
+    "url": "games/minecraft",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [
+      "gamepass"
+    ],
+    "usd": "$29.99",
+    "vibe": [
+      "Family"
+    ]
+  },
+  {
+    "slug": "moving-out-2",
+    "name": "Moving Out 2",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Slapstick furniture-moving co-op with Assist Mode and cross-play.",
+    "tags": [
+      "2\u20134 players",
+      "Cross-play",
+      "Party"
+    ],
+    "cover": "coral",
+    "url": "games/moving-out-2",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [
+      "psplus"
+    ],
+    "usd": "$29.99",
+    "vibe": [
+      "Family",
+      "Party"
+    ]
+  },
+  {
+    "slug": "overcooked-2",
+    "name": "Overcooked! 2",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Fast, hilarious kitchen teamwork for 2\u20134 players locally or online.",
+    "tags": [
+      "2\u20134 players",
+      "Couch co-op",
+      "Short sessions"
+    ],
+    "cover": "coral",
+    "url": "games/overcooked-2",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [
+      "gamepass",
+      "psplus"
+    ],
+    "usd": "$24.99",
+    "vibe": [
+      "Family",
+      "Party"
+    ]
+  },
+  {
+    "slug": "payday-2",
+    "name": "PAYDAY 2",
+    "players": "2-4",
+    "mode": [
+      "online"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "friend"
+    ],
+    "desc": "4-player heist shooter with stealth and loud mission approaches.",
+    "tags": [
+      "4 players",
+      "Heist",
+      "Online"
+    ],
+    "cover": "darkcover",
+    "url": "games/payday-2",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [],
+    "usd": "$9.99",
+    "vibe": [
+      "Under $10"
+    ]
+  },
+  {
+    "slug": "phasmophobia",
+    "name": "Phasmophobia",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "friend",
+      "partner"
+    ],
+    "desc": "4-player ghost-hunting investigation with proximity voice and cross-play.",
+    "tags": [
+      "4 players",
+      "Horror",
+      "Cross-play"
+    ],
+    "cover": "darkcover",
+    "url": "games/phasmophobia",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Under $20",
+      "Horror"
+    ]
+  },
+  {
+    "slug": "pico-park",
+    "name": "PICO PARK",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "friend",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Cheap, chaotic 2\u20138 player puzzle action where everyone must cooperate.",
+    "tags": [
+      "Under $10",
+      "2\u20138 players",
+      "Party"
+    ],
+    "cover": "",
+    "url": "games/pico-park",
+    "plat": [
+      "pc",
+      "switch2"
+    ],
+    "subs": [],
+    "usd": "$4.99",
+    "vibe": [
+      "Under $10",
+      "Party"
+    ]
+  },
+  {
+    "slug": "plateup",
+    "name": "PlateUp!",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend"
+    ],
+    "desc": "Roguelike restaurant automation and kitchen co-op for 1\u20134 players.",
+    "tags": [
+      "2\u20134 players",
+      "Replayable",
+      "Couch + Online"
+    ],
+    "cover": "coral",
+    "url": "games/plateup",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [
+      "gamepass"
+    ],
+    "usd": "$19.99",
+    "vibe": [
+      "Under $20",
+      "Date Night"
+    ]
+  },
+  {
+    "slug": "portal-2",
+    "name": "Portal 2",
+    "players": "2",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "nongamer"
+    ],
+    "desc": "Essential 2-player spatial puzzle campaign rewarding communication over reflexes.",
+    "tags": [
+      "2 players",
+      "Under $10",
+      "Puzzle"
+    ],
+    "cover": "coral",
+    "url": "games/portal-2",
+    "plat": [
+      "pc",
+      "switch2"
+    ],
+    "subs": [],
+    "usd": "$9.99",
+    "vibe": [
+      "Under $10",
+      "Date Night"
+    ]
+  },
+  {
+    "slug": "raft",
+    "name": "Raft",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend"
+    ],
+    "desc": "Relaxed ocean survival where you expand a floating base together.",
+    "tags": [
+      "2\u20134 players",
+      "Survival",
+      "Relaxing"
+    ],
+    "cover": "darkcover",
+    "url": "games/raft",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Under $20",
+      "Survival"
+    ]
+  },
+  {
+    "slug": "rayman-legends",
+    "name": "Rayman Legends",
+    "players": "2-4",
+    "mode": [
+      "local"
+    ],
+    "onecopy": true,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Forgiving, joyful 2D couch co-op platformer with musical levels.",
+    "tags": [
+      "2\u20134 players",
+      "One-copy local",
+      "Beginner"
+    ],
+    "cover": "lime",
+    "url": "games/rayman-legends",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Co-op"
+    ]
+  },
+  {
+    "slug": "risk-of-rain-2",
+    "name": "Risk of Rain 2",
+    "players": "2-4",
+    "mode": [
+      "online"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "friend"
+    ],
+    "desc": "Escalating 3D roguelike shooter built for 2\u20134 player runs.",
+    "tags": [
+      "2\u20134 players",
+      "Roguelike",
+      "Online"
+    ],
+    "cover": "darkcover",
+    "url": "games/risk-of-rain-2",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Co-op"
+    ]
+  },
+  {
+    "slug": "sackboy-a-big-adventure",
+    "name": "Sackboy: A Big Adventure",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Polished 3D co-op platformer with optional multiplayer bonus levels.",
+    "tags": [
+      "2\u20134 players",
+      "Family",
+      "Couch + Online"
+    ],
+    "cover": "coral",
+    "url": "games/sackboy-a-big-adventure",
+    "plat": [
+      "pc",
+      "ps5"
+    ],
+    "subs": [
+      "psplus"
+    ],
+    "usd": "$59.99",
+    "vibe": [
+      "Family"
+    ]
+  },
+  {
+    "slug": "sea-of-stars",
+    "name": "Sea of Stars",
+    "players": "2-3",
+    "mode": [
+      "local"
+    ],
+    "onecopy": true,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend"
+    ],
+    "desc": "Turn-based RPG with 3-player local Single Player+ drop-in co-op.",
+    "tags": [
+      "2\u20133 players",
+      "RPG",
+      "One-copy local"
+    ],
+    "cover": "lime",
+    "url": "games/sea-of-stars",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [
+      "psplus"
+    ],
+    "usd": "$34.99",
+    "vibe": [
+      "RPG"
+    ]
+  },
+  {
+    "slug": "sea-of-thieves",
+    "name": "Sea of Thieves",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "friend",
+      "partner"
+    ],
+    "desc": "Shared-ship pirate adventures across PC, PlayStation, and Xbox.",
+    "tags": [
+      "2\u20134 players",
+      "Cross-play",
+      "Open world"
+    ],
+    "cover": "darkcover",
+    "url": "games/sea-of-thieves",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [
+      "gamepass"
+    ],
+    "usd": "$39.99",
+    "vibe": [
+      "4-Player"
+    ]
+  },
+  {
+    "slug": "spiritfarer",
+    "name": "Spiritfarer",
+    "players": "2",
+    "mode": [
+      "local"
+    ],
+    "onecopy": true,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "nongamer"
+    ],
+    "desc": "Cozy 2-player management adventure where player two controls Daffodil the cat.",
+    "tags": [
+      "2 players",
+      "Relaxing",
+      "One-copy local"
+    ],
+    "cover": "lime",
+    "url": "games/spiritfarer",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [
+      "psplus"
+    ],
+    "usd": "$29.99",
+    "vibe": [
+      "Date Night"
+    ]
+  },
+  {
+    "slug": "split-fiction",
+    "name": "Split Fiction",
+    "players": "2",
+    "mode": [
+      "online",
+      "local",
+      "crossplay"
+    ],
+    "onecopy": true,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "nongamer"
+    ],
+    "desc": "Hazelight's 2025 2-player sci-fi & fantasy adventure with Friend's Pass and full crossplay.",
+    "tags": [
+      "2 players",
+      "Friend's Pass",
+      "Cross-play"
+    ],
+    "cover": "lime",
+    "url": "games/split-fiction",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [],
+    "usd": "$49.99",
+    "vibe": [
+      "Date Night"
+    ]
+  },
+  {
+    "slug": "stardew-valley",
+    "name": "Stardew Valley",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Calming farm and town co-op sim for low-stress evenings.",
+    "tags": [
+      "Relaxing",
+      "Low-spec",
+      "2\u20138 players"
+    ],
+    "cover": "coral",
+    "url": "games/stardew-valley",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [
+      "gamepass"
+    ],
+    "usd": "$14.99",
+    "vibe": [
+      "Date Night",
+      "Family",
+      "Under $20"
+    ]
+  },
+  {
+    "slug": "terraria",
+    "name": "Terraria",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "family"
+    ],
+    "desc": "2D exploration, boss arenas, and base building for any PC.",
+    "tags": [
+      "2\u20134 players",
+      "Low-spec",
+      "Progression"
+    ],
+    "cover": "coral",
+    "url": "games/terraria",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [],
+    "usd": "$9.99",
+    "vibe": [
+      "Under $10",
+      "Family"
+    ]
+  },
+  {
+    "slug": "the-forest",
+    "name": "The Forest",
+    "players": "2-4",
+    "mode": [
+      "online"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "friend",
+      "partner"
+    ],
+    "desc": "Tense island survival horror with base fortification and cave exploration.",
+    "tags": [
+      "Survival",
+      "Horror",
+      "Online"
+    ],
+    "cover": "darkcover",
+    "url": "games/the-forest",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Co-op"
+    ]
+  },
+  {
+    "slug": "trine-5",
+    "name": "Trine 5: A Clockwork Conspiracy",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "family"
+    ],
+    "desc": "Puzzle-platforming where Wizard, Knight, and Thief combine abilities.",
+    "tags": [
+      "2\u20134 players",
+      "Puzzle",
+      "Couch + Online"
+    ],
+    "cover": "coral",
+    "url": "games/trine-5",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Co-op"
+    ]
+  },
+  {
+    "slug": "ultimate-chicken-horse",
+    "name": "Ultimate Chicken Horse",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "friend",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Build-your-own-obstacle platformer with full cross-play.",
+    "tags": [
+      "2\u20134 players",
+      "Cross-play",
+      "Party"
+    ],
+    "cover": "",
+    "url": "games/ultimate-chicken-horse",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [],
+    "usd": "$14.99",
+    "vibe": [
+      "Under $20",
+      "Party"
+    ]
+  },
+  {
+    "slug": "unrailed",
+    "name": "Unrailed!",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "local",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend",
+      "family"
+    ],
+    "desc": "Fast-paced track-laying co-op before your train derails.",
+    "tags": [
+      "2\u20134 players",
+      "Short sessions",
+      "Cross-play"
+    ],
+    "cover": "coral",
+    "url": "games/unrailed",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Under $20",
+      "Party"
+    ]
+  },
+  {
+    "slug": "unravel-two",
+    "name": "Unravel Two",
+    "players": "2",
+    "mode": [
+      "local"
+    ],
+    "onecopy": true,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "family",
+      "nongamer"
+    ],
+    "desc": "2-player yarn physics platformer where one player can carry the other past tough jumps.",
+    "tags": [
+      "2 players",
+      "One-copy local",
+      "Couples"
+    ],
+    "cover": "lime",
+    "url": "games/unravel-two",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [
+      "gamepass"
+    ],
+    "usd": "$19.99",
+    "vibe": [
+      "Date Night",
+      "Under $20"
+    ]
+  },
+  {
+    "slug": "untitled-goose-game",
+    "name": "Untitled Goose Game",
+    "players": "2",
+    "mode": [
+      "local"
+    ],
+    "onecopy": true,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Low-stress 2-player slapstick stealth in a sleepy English village.",
+    "tags": [
+      "2 players",
+      "One-copy local",
+      "No mic needed"
+    ],
+    "cover": "lime",
+    "url": "games/untitled-goose-game",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [],
+    "usd": "$19.99",
+    "vibe": [
+      "Under $20",
+      "Family",
+      "Date Night"
+    ]
+  },
+  {
+    "slug": "valheim",
+    "name": "Valheim",
+    "players": "4+",
+    "mode": [
+      "online",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "friend",
+      "partner"
+    ],
+    "desc": "Viking co-op survival built around sailing, fort building, and boss prep.",
+    "tags": [
+      "Survival",
+      "Cross-play",
+      "Persistent"
+    ],
+    "cover": "darkcover",
+    "url": "games/valheim",
+    "plat": [
+      "pc",
+      "xbox"
+    ],
+    "subs": [
+      "gamepass"
+    ],
+    "usd": "$19.99",
+    "vibe": [
+      "Under $20",
+      "Survival"
+    ]
+  },
+  {
+    "slug": "we-were-here",
+    "name": "We Were Here",
+    "players": "2",
+    "mode": [
+      "online",
+      "crossplay"
+    ],
+    "onecopy": true,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend"
+    ],
+    "desc": "Free 2-player asymmetric walkie-talkie escape puzzle.",
+    "tags": [
+      "Free",
+      "2 players",
+      "Puzzle"
+    ],
+    "cover": "lime",
+    "url": "games/we-were-here",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [],
+    "usd": "Free",
+    "vibe": [
+      "Under $10",
+      "Date Night"
+    ]
+  },
+  {
+    "slug": "reanimal",
+    "name": "REANIMAL",
+    "players": "2",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": true,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "friend"
+    ],
+    "desc": "Tarsier Studios' Feb 2026 2-player horror adventure with local, online, and Friend's Pass.",
+    "tags": [
+      "2026 release",
+      "2 players",
+      "Friend's Pass"
+    ],
+    "cover": "lime",
+    "url": "games/reanimal",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [],
+    "usd": "$39.99",
+    "vibe": [
+      "Horror Duo"
+    ]
+  },
+  {
+    "slug": "lego-voyagers",
+    "name": "LEGO Voyagers",
+    "players": "2",
+    "mode": [
+      "online",
+      "local"
+    ],
+    "onecopy": true,
+    "skill": [
+      "beginner",
+      "mixed"
+    ],
+    "with": [
+      "partner",
+      "family",
+      "nongamer"
+    ],
+    "desc": "Cozy 2-player LEGO brick puzzle adventure with Friend's Pass.",
+    "tags": [
+      "2 players",
+      "Friend's Pass",
+      "Beginner"
+    ],
+    "cover": "lime",
+    "url": "games/lego-voyagers",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox",
+      "switch2"
+    ],
+    "subs": [],
+    "usd": "$24.99",
+    "vibe": [
+      "Date Night",
+      "Family"
+    ]
+  },
+  {
+    "slug": "abiotic-factor",
+    "name": "Abiotic Factor",
+    "players": "2-4",
+    "mode": [
+      "online",
+      "crossplay"
+    ],
+    "onecopy": false,
+    "skill": [
+      "mixed"
+    ],
+    "with": [
+      "friend",
+      "partner"
+    ],
+    "desc": "Sci-fi facility survival crafting for 1\u20136 players with base-building roles and dedicated servers.",
+    "tags": [
+      "1\u20136 players",
+      "Survival",
+      "Cross-play"
+    ],
+    "cover": "darkcover",
+    "url": "games/abiotic-factor",
+    "plat": [
+      "pc",
+      "ps5",
+      "xbox"
+    ],
+    "subs": [
+      "gamepass",
+      "psplus"
+    ],
+    "usd": "$34.99",
+    "vibe": [
+      "Survival",
+      "4-Player"
+    ]
+  }
+]
